@@ -1,0 +1,13 @@
+{
+  "name": "wanderbot",
+  "version": "1.0.0",
+  "main": "ai_bot.js",
+  "scripts": {
+    "start": "node ai_bot.js"
+  },
+  "dependencies": {
+    "express": "*",
+    "mineflayer": "*",
+    "mineflayer-pathfinder": "*"
+  }
+}
